@@ -1,0 +1,16 @@
+{
+  "name": "補好管家 TutorCentre Hub",
+  "short_name": "補好管家",
+  "description": "補習中心平台：課程班別、點名、收費紀錄、家長報告、試堂跟進、導師排班。學生資料只存裝置，零上傳、永不賣廣告。",
+  "lang": "zh-Hant-HK",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0e7a5f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

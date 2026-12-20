@@ -1,0 +1,10 @@
+{
+  "app": "TutorCentreHub",
+  "version": "1.0.0",
+  "released": "2026-12-19",
+  "notes": {
+    "zh-Hant": "首版：課程班別、點名、收費紀錄（只紀錄唔收款）、家長報告、試堂跟進、導師排班衝突檢查、報表 CSV／列印、雙模式三語、PIN 同角色權限、最多 5 個自帶 AI Agent（本地免費優先）。學生資料只存裝置，永不賣廣告。",
+    "zh-Hans": "首版：课程班别、点名、收费纪录（只纪录不收款）、家长报告、试堂跟进、导师排班冲突检查、报表 CSV／打印、双模式三语、PIN 和角色权限、最多 5 个自带 AI Agent（本地免费优先）。学生资料只存装置，永不卖广告。",
+    "en": "First release: classes, attendance, fee records (record-only), parent reports, trial follow-up, tutor clash checks, CSV/print reports, dual mode, trilingual, PIN + roles, up to 5 bring-your-own AI agents (local/free first). Student data stays on-device; never any ads."
+  }
+}
